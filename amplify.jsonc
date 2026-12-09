@@ -4,7 +4,7 @@
     "install": "npm ci",
     // amplify_outputs.json is gitignored, so generate it from the deployed Gen 2 backend before tsc/vite need it.
     // AMPLIFY_APP_ID and AMPLIFY_BRANCH are set per environment with `aws amplifygen3 var set`.
-    "build": "npx ampx generate outputs --app-id $AMPLIFY_APP_ID --branch $AMPLIFY_BRANCH && npm run build",
+    "build": "npx ampx generate outputs --app-id amplify-vite-react-template --branch main && npm run build",
     "output_directory": "dist"
   },
   "env": {
